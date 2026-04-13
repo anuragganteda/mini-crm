@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mini CRM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📊 Mini CRM Dashboard</h1>
+
+        <!-- Add Lead Card -->
+        <div class="card">
+            <h2>Add New Lead</h2>
+            <form id="leadForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="source" placeholder="Source (Website, Ads...)">
+                </div>
+
+                <textarea id="notes" placeholder="Add notes..."></textarea>
+
+                <button type="submit" class="btn-primary">Add Lead</button>
+            </form>
+        </div>
+
+        <!-- Leads Table -->
+        <div class="card">
+            <h2>All Leads</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Notes</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="leadTable"></tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<div id="particles-js"></div>
+
+<script>
+    particlesJS("particles-js", {
+        particles: {
+            number: { value: 60 },
+            size: { value: 3 },
+            move: { speed: 2 },
+            line_linked: { enable: true },
+        }
+    });
+</script>
+<div class="stats">
+
+    <div class="stat-card">
+        <h3 id="totalLeads">0</h3>
+        <p>Total Leads</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="convertedLeads">0</h3>
+        <p>Converted</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="contactedLeads">0</h3>
+        <p>Contacted</p>
+    </div>
+
+</div>
+<input type="text" id="search" placeholder="🔍 Search leads...">
